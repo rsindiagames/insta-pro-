@@ -1,24 +1,17 @@
+
 {
   "expo": {
-    "name": "gnarly-blue-yogurt",
-    "slug": "snack-856043b0-4e3a-4085-95b9-8dc72a01b9e3",
+    "name": "InstaPro",
+    "slug": "insta-pro",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.rsindiagames.instapro"
+    },
     "ios": {
       "supportsTablet": true
-    },
-    "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
-    },
-    "web": {
-      "favicon": "./assets/favicon.png"
     }
   }
 }
+
